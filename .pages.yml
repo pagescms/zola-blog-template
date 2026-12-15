@@ -1,0 +1,24 @@
+media:
+  input: static/uploads
+  output: /uploads
+content:
+  - name: posts
+    label: Posts
+    type: collection
+    path: content/posts
+    exclude: [_index.md]
+    subfolders: false
+    format: toml-frontmatter
+    filename: '{primary}.md'
+    fields:
+      - { name: title, type: string, required: true }
+      - { name: description, type: text }
+      - { name: date, type: date, required: true }
+      - { name: draft, type: boolean, default: true }
+      - name: extra
+        label: Story details
+        type: object
+        fields:
+          - { name: author, type: string }
+          - { name: cover, type: image }
+      - { name: body, type: rich-text }

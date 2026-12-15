@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block main %}
+<h1>{{ section.title }}</h1>
+<div class="posts">
+  {% for post in section.pages %}
+  <article>
+    {% if post.extra.cover %}<img src="{{ post.extra.cover }}" alt="">{% endif %}
+    <h2><a href="{{ post.path }}">{{ post.title }}</a></h2>
+    {% if post.description %}<p>{{ post.description }}</p>{% endif %}
+  </article>
+  {% endfor %}
+</div>
+{% endblock main %}
