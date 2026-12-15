@@ -1,4 +1,4 @@
-# Zola blog with Pages CMS
+# Zola 0.23.6 blog with Pages CMS
 
 A static blog with four Markdown stories, local cover images and TOML front matter. [Pages CMS](https://app.pagescms.org/) edits the files in your GitHub repository. Zola builds the site.
 
@@ -22,8 +22,10 @@ Open [localhost:1111](http://localhost:1111/). Pull the latest commit to see cha
 
 New posts start as drafts. Enter a title and date, then choose a cover under **Story details**. Clear **Draft** when the story is ready for a regular build. The homepage lists posts by date, newest first.
 
-See the [Zola setup guide](GUIDE.md) to adapt [`.pages.yml`](.pages.yml) to an existing site or change the fields.
+Edit [`.pages.yml`](.pages.yml) to change the fields. The [setup guide](GUIDE.md) explains how to adapt this configuration to an existing site.
 
 ## Deploy
 
 Set `base_url` in [`zola.toml`](zola.toml) to your domain. Configure your host to run `zola build` with Zola 0.23.6 and publish the contents of `public/` at your domain root. Enable builds on pushes to your publishing branch to publish saved changes automatically.
+
+[Pages CMS configuration](https://pagescms.org/docs/configuration/) · [MIT license](LICENSE)
